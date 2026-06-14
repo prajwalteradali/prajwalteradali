@@ -1,13 +1,15 @@
-# 💫 Hi 👋, I'm Prajwal Teradali
+ 💫 Hi 👋, I'm Prajwal Teradali
 **A passionate Java FUllStack Developer || ECE Graduate ||
 
-Email Me 👉 ✉️ **prajwalteradali.gmailcom** For Hiring. 😊😊
-
+- 👋 Hi, I'm Prajwal Teradali
+- 🎓 Electronics & Communication Engineering Graduate (2026)
 - 🌱 **I’m currently learning:** Java FullStack Development
-- 🤔  **I’m looking for Jobs on:** Java Developer, Java FullStack Developer, Backend Developer, Software Developer etc
+- 🌐 **Skilled in** Java, Spring Boot, Hibernate, JDBC, HTML, CSS, JavaScript, and SQL
+- ☁️ **Exploring**  Modern Software Development
+- 🚀 **Passionate about building scalable and impactful solutions**
+- 🤔  **I’m looking for Jobs on:** Java Developer, Java FullStack Developer, Backend Developer, Software Developer etc based  on Java Domain
 - 📫 **How to reach me:** prajwalteradali@gmail.com
-- 😄 **Pronouns:** Mr.Prajwal Teradali
-- ⚡ **We grow through what we go through**
+- ⚡ **We grow through what we go through**  
   
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prjwl_23) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/prajwal-teradali-2k423) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prajwalteradali@gmail.com) 
