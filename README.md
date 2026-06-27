@@ -1,4 +1,4 @@
- 💫 Hi 👋, I'm Prajwal Teradali
+
 **A passionate Java FUllStack Developer || ECE Graduate ||
 
 - 👋 Hi, I'm Prajwal Teradali
